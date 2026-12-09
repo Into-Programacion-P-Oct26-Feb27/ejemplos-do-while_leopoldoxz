@@ -32,7 +32,12 @@ public class Ejemplo02 {
             //   si == s == >
             if (salida.equals("s") || salida.equals("si")
                     ||salida.equals("yes") || salida.equals("si")) { // f
-                bandera = false;               
+                bandera = false;  
+                /*
+                Aumenté las condiciones utilizando el operador lógico OR
+                para que el programa pueda reconocer diferentes formas
+                de salida
+                */
             }
             
         } while (bandera); // (bandera==true)
@@ -40,3 +45,4 @@ public class Ejemplo02 {
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }
 }
+

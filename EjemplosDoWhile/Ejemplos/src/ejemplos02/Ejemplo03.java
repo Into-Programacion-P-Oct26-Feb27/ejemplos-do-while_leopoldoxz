@@ -23,14 +23,17 @@ public class Ejemplo03 {
         int salida;
         double sumaNotas = 0;
         
+        
         do {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
             
-            
+             sumaNotas = sumaNotas + nota;          
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
-
+            
+           
+            
             if (salida == -111) {
                 bandera = false;
             }
@@ -39,5 +42,6 @@ public class Ejemplo03 {
         
         
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
+      
     }
 }
